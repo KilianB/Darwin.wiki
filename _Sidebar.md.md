@@ -1,7 +1,8 @@
-<ol>
- <li></li>
+<ul>
+ <li>Selection</li>
+ <li>Mutation</li>
  <li>Examples</li>
- <ol>
+ <ul>
   <li>String</li>  
- </ol>
-</ol>
+ </ul>
+</ul>
