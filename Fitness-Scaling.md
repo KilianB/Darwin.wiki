@@ -33,9 +33,11 @@ A common approach is rank scaling. Rank scaling allows fit individuals to play a
 </p>
 
 
-Proportional scaling 
+## Proportional scaling 
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/9025925/46620235-752dd800-cb24-11e8-8e8a-f8d24a958b04.jpg"/>
 </p>
+
+## Age Scaling
 
