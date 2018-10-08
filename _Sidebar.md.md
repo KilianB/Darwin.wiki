@@ -1,17 +1,25 @@
 <ul>
- <li>Fitness Scaling</li>
- <li>Parent Selection</li>
- <li>Mutation</li>
- <li>Crossover</li>
- <li>Clone Prevention</li> 
- <li>Migration</li>
-<li>Charting</li>
-<li>Numerical</li>
+	<li>Reproduction</li>
+	<ul>
+		<li>Fitness Scaling</li>
+		<li>Parent Selection</li>
+		<li>Mutation</li>
+		<li>Crossover</li>
+		<ul>
+			<li>Fuzzy - Discrete</li>
+			<li>Crossover Strategy</li>
+		</ul>
+		<li>Clone Prevention</li> 
+	</ul>
 
-<li>Examples</li>
- <ul>
-  <li>String</li>  
+	<li>Migration</li>
+	<li>Charting</li>
+	<li>Numerical</li>
 
-  <li></li>
- </ul>
+	<li>Examples</li>
+	<ul>
+		<li>String</li>  
+
+		<li></li>
+	</ul>
 </ul>
