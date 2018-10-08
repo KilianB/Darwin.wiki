@@ -3,7 +3,7 @@
 	<ul>
 		<li><a href="Fitness-Scaling">Fitness Scaling</a></li>
 		<li>Parent Selection</li>
-		<li>Mutation</li>
+		<li><a href="Mutation">Mutation</a></li>
 		<li><a href="Crossover">Crossover</a></li>
 		<ul>
 			<li><a href="Crossover#fuzzy-vs-discrete">Fuzzy - Discrete</a></li>
