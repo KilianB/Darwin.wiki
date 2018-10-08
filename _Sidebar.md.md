@@ -8,7 +8,7 @@
 		<ul>
 			<li>Fuzzy - Discrete</li>
 			<li>Crossover Strategy</li>
-<li><a href="/Crossover#crossover-strategy">Crossover Strategy</a></li>
+<li><a href="Crossover#crossover-strategy">Crossover Strategy</a></li>
 		</ul>
 		<li>Clone Prevention</li> 
 	</ul>
