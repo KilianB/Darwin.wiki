@@ -1,7 +1,7 @@
 <ul>
 	<li>Reproduction</li>
 	<ul>
-		<li>Fitness Scaling</li>
+		<li><a href="Fitness-Scaling">Fitness Scaling</a></li>
 		<li>Parent Selection</li>
 		<li>Mutation</li>
 		<li><a href="Crossover">Crossover</a></li>
