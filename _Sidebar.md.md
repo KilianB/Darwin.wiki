@@ -6,7 +6,7 @@
 		<li>Mutation</li>
 		<li><a href="Crossover">Crossover</a></li>
 		<ul>
-			<li>Fuzzy - Discrete</li>
+			<li><a href="Crossover#fuzzy-vs-discrete">Fuzzy - Discrete</a></li>
 <li><a href="Crossover#crossover-strategy">Crossover Strategy</a></li>
 		</ul>
 		<li>Clone Prevention</li> 
