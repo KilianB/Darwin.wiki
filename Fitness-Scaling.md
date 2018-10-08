@@ -15,7 +15,7 @@ Depending on how fitness scaling alters the fitness value
  In order to work with fitness values 
 
 
-## Rank Scaling **Default**
+## Rank Scaling _Default_
 A common approach is rank scaling. Rank scaling allows fit individuals to play a more dominant role in reproduction while still giving weaker individuals a chance to participate in the overall procedure.
 
  Individuals are sorted ascendingly based on their fitness value and assigned a rank equivalent to it's position. Individuals with the exact same fitness will be assigned the same rank.
