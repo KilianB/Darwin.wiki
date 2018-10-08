@@ -16,9 +16,12 @@ Depending on how fitness scaling alters the fitness value
 
 
 ## Rank Scaling _Default_
-A common approach is rank scaling. Rank scaling allows fit individuals to play a more dominant role in reproduction while still giving weaker individuals a chance to participate in the overall procedure.
+Rank scaling allows fit individuals to play a more dominant role in reproduction while still giving weaker individuals a chance to participate in the overall procedure. Individuals are sorted ascendingly based on their fitness value and assigned a rank equivalent to it's position. Individuals with the exact same fitness will be assigned the same rank.
 
- Individuals are sorted ascendingly based on their fitness value and assigned a rank equivalent to it's position. Individuals with the exact same fitness will be assigned the same rank.
+### Init
+
+`.withScalingStrategy(new RankScaling())`
+
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/9025925/46620236-752dd800-cb24-11e8-934e-f974cc9f649a.jpg"/>
@@ -28,6 +31,10 @@ A common approach is rank scaling. Rank scaling allows fit individuals to play a
 
 ## Top Scaling
 
+Top scaling `.withScalingStrategy(new TopScaling(double topPercentage))`
+
+
+
 <p align="center">
  <img src="https://user-images.githubusercontent.com/9025925/46620237-75c66e80-cb24-11e8-84ea-270c5a72265f.jpg"/>
 </p>
@@ -35,9 +42,14 @@ A common approach is rank scaling. Rank scaling allows fit individuals to play a
 
 ## Proportional scaling 
 
+`.withScalingStrategy(new ProportionalScaling())`
+
 <p align="center">
  <img src="https://user-images.githubusercontent.com/9025925/46620235-752dd800-cb24-11e8-8e8a-f8d24a958b04.jpg"/>
 </p>
 
 ## Age Scaling
 
+`.withScalingStrategy(new AgeScaling(ScalingStrategy starat))`
+
+Take the scaled fitness and multiply the incomming with rank scaling..
