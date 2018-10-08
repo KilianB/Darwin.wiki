@@ -30,18 +30,55 @@ On the flip side **discrete variables** are variables which can **not** be mathe
 
 ## Implementation Example
 
-The crossover operation is defined in the Individual's crossover function and has to be implemented on a per problem basis. Opposed to most implementation Darwin allows for an arbitrary number of parent's to be part of the crossover step.
+Given a limited population size it regularly happens that more crossover parents are needed than individuals are present in the initial population. In this case parents may be used multiple times as defined in the [[Selection strategy|Selection strategy]]. To prevent clones from appearing Darwin does it's best to avoid identical parents participating in the same crossover operation.
+
+The crossover operation is defined in the Individual's crossover functions and has to be implemented on a per problem basis. Opposed to most implementations we allow for an arbitrary number of parent's to be part of the crossover step.
 
 ````Java
-public abstract Individual crossover(CrossoverStrategy crossoverStrategy, Individual... crossoverParent);
+public abstract Individual crossover(CrossoverStrategyFuzzy crossoverStrategy, Individual... crossoverParent);
+public abstract Individual crossover(CrossoverStrategyDiscrete crossoverStrategy, Individual... crossoverParent);
 ````
+
+The `crossoverStrategy` dictates how genes should be selected from the parents passed on in the `crossoverParent` array. As described beforehand, crossover strategies may either employ a fuzzy or discrete approach and handling these differ slightly.
+`getCrossoverVectorDiscrete` will return a crossover vector containing the index pointing to a parent that should be used as source of the gene. 
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/9025925/46599393-8b697300-cae7-11e8-8ed7-799df9e82153.jpg" />
+</p>
+
+````Java
+//Discrete crossover
+int[] crossoverVector = crossoverStrategy.getCrossoverVectorDiscrete(crossoverParent);
+//For each gene
+for(int i = 0; i < crossoverVector.length; i++) {
+    int parIndex = crossoverVector[i]; 
+    newValues[i] = crossoverParent[parIndex].getValue(i);
+}
+````
+
+***
+
+
+
+<img align="right" src="https://user-images.githubusercontent.com/9025925/46599755-70e3c980-cae8-11e8-8c91-0731a2e83466.jpg"/>
+
+`getCrossoverMatrixFuzzy` returns a matrix indicating how much each parent contributes to the new gene. If we are working with numerical primitives we can employ the following code:
+
+````Java
+for(int parIndex = 0; parIndex < crossoverParent.length; parIndex++) {
+    for(int gene = 0; gene < genes.length; gene++) {
+        newValues[gene] += crossoverParent[parIndex].getValue(gene);
+    }
+}
+````
+
+An individual may choose to support both fuzzy and discrete strategies 
+
 
 Be aware that analogous to mutation the state of individuals is immutable and therefor a new individual has to be generated and returned at the end of this function.
 
 crossoverStrategies may implement a 
 
-`getCrossoverVectorDiscrete`
-`getCrossoverMatrixFuzzy`
 
 Discrete crossover strategies return a crossover vector which indicates for every gene who's parent's gene should be passed on.
 
