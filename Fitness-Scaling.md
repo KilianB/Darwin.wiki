@@ -1,6 +1,6 @@
 # Fitness Scaling
 
-Each individual possess a fitness value indicating how good of a solution this object represents. The lower the value, the  better the solutions is. A fitness of 0 representing an optimal solution. In order to work with fitness values it has to be normalized to a known range. 
+Each individual possess a fitness value indicating how good of a solution this object represents. The lower the value, the  better the gene combination. A fitness of 0 representing an optimal solution. In order to work with fitness values it has to be normalized to a known range. 
 The genetic algorithm uses the newly computed metric to determine which individuals are picked how often as parents for the next generation see: [[selection strategies|Parent-Selection#selection-strategies]] for more information how it is used.
 
 
