@@ -11,15 +11,12 @@
 		</ul>
 		<li>Clone Prevention</li> 
 	</ul>
-
 	<li>Migration</li>
 	<li>Charting</li>
 	<li>Numerical</li>
-
 	<li>Examples</li>
 	<ul>
 		<li>String</li>  
-
 		<li></li>
 	</ul>
 </ul>
