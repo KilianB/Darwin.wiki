@@ -4,7 +4,7 @@
 		<li>Fitness Scaling</li>
 		<li>Parent Selection</li>
 		<li>Mutation</li>
-		<li>Crossover</li>
+		<li><a href="Crossover">Crossover</a></li>
 		<ul>
 			<li>Fuzzy - Discrete</li>
 <li><a href="Crossover#crossover-strategy">Crossover Strategy</a></li>
