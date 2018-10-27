@@ -21,6 +21,14 @@ geneticAlgorithm.calculate(0);
 
 
 ## Overall Progress
+The overall progress pane gives a survey of the fitness of the population. It's strong suit is to visualize development of the fitness values as well as population diversity and overall progress. It's really suited to see how choosing different algorithm settings influence the behavior of the calculation. 
+
+The overall progress pane is straight forward. All you have to do is 
+
+Be aware that 
+
+
+Right clicking on the graph allows you to export it as an ..
 
 
 
@@ -30,10 +38,21 @@ The variable in
 ### The color key 
 
 
+### Variable Descriptor Interface
+
+
+Categories are assigned by utilizing the `equals()` and `hashCode()` contract
+
+
 
 A logaritmic scaling of the fitness puts more weight on the high end of the 
 
+**How to read the chart**
+The Y-Axis mirrors it values!. Opposed to ordinary graphs high values are plotted at the bottom and low values are plotted at the top of the graph. Originally this design was implemented due to only finesses being plotted on the axis and a low fitness indicating a high .
 
-The Y-Axis mirrors it values!. Opposed to ordinary graphs high values are plotted at the bottom and low values are plotted at the top of the graph. Originally this design was implemented due to only fitnesses being plotted on the axis and a low fitness indicating a high .
+The color key visualizes the average normalized fitness of all solutions in this square. This means that a red square does not necessarily mean the best solution will be found there but that solutions present there are on average pretty good. Be aware that average values are also depended on sample sizes which usually vary widely on these charts. 
+
+The best found solution will always be at 100% fitness while the worst will be at 0%. Due to it's nature, genetic algorithm, the overall individual fitness is not normally distributed but skewed towards a low value when taking every generation and individual into consideration. Logarithmically scaling the color key allows to offset the heavy density found at the bottom and lets you differentiate the areas of interest more closely. 
+
 
 This might be changed in the future but the user should be aware of the axis when reading the charts
