@@ -9,7 +9,9 @@
 
 ### Quick Rundown How do GA's work
 
-Darwin extends upon the steps outlined in <a href="https://se.mathworks.com/help/gads/genetic-algorithm.html">Mathworks</a> genetic algorithm, deviating slightly from most common implementation found elsewhere. 
+Darwin extends upon the steps outlined in <a href="https://se.mathworks.com/help/gads/genetic-algorithm.html">Mathworks'</a> genetic algorithm, deviating slightly from most common implementation found elsewhere. -Namely, offsprings are not generated in pairs. The reproduction task is subdivided into elite, crossover and mutation children as well as a clone prevention phase.
+The algorithm allows full customization and supports n-parental crossover operations.
+
  
 #### Terminology 
 * **Fitness function:** the main objective of the genetic algorithm is to minimize a given function, otherwise known as objective function. The **fitness value** of an individual indicates how good of a solution the given answer represents
