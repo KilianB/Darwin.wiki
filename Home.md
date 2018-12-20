@@ -3,15 +3,19 @@
 
 # Darwin
 
-
-
 >The genetic algorithm is a method for solving both constrained and unconstrained optimization problems that is based on natural selection, the process that drives biological evolution. The genetic algorithm repeatedly modifies a population of individual solutions. At each step, the genetic algorithm selects individuals at random from the current population to be parents and uses them to produce the children for the next generation. Over successive generations, the population "evolves" toward an optimal solution. You can apply the genetic algorithm to solve a variety of optimization problems that are not well suited for standard optimization algorithms, including problems in which the objective function is discontinuous, nondifferentiable, stochastic, or highly nonlinear [1]
 
 ### Quick Rundown How do GA's work
 
-Darwin extends upon the steps outlined in <a href="https://se.mathworks.com/help/gads/genetic-algorithm.html">Mathworks'</a> genetic algorithm, deviating slightly from most common implementation found elsewhere. -Namely, offsprings are not generated in pairs. The reproduction task is subdivided into elite, crossover and mutation children as well as a clone prevention phase.
-The algorithm allows full customization and supports n-parental crossover operations.
+Darwin extends upon the steps outlined in <a href="https://se.mathworks.com/help/gads/genetic-algorithm.html">Mathworks'</a> genetic algorithm, deviating slightly from most common implementation found elsewhere. The reproduction task is subdivided into elite, crossover and mutation children as well as a clone prevention phase. Resulting offspring are not generated in pairs and the algorithm allows full customization and supports n-parental crossover operations.
 
+## Features
+
+-
+-
+-
+-
+-
  
 #### Terminology 
 * **Fitness function:** the main objective of the genetic algorithm is to minimize a given function, otherwise known as objective function. The **fitness value** of an individual indicates how good of a solution the given answer represents
@@ -33,6 +37,9 @@ The algorithm allows full customization and supports n-parental crossover operat
 ### Featues
 
 
+![dna_logo](https://user-images.githubusercontent.com/9025925/46655146-0a73af80-cbab-11e8-9c6a-465d40f4d624.jpg)
+
+## N - Parental Recombination
 
 
 ![dna_logo](https://user-images.githubusercontent.com/9025925/46655146-0a73af80-cbab-11e8-9c6a-465d40f4d624.jpg)
