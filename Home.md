@@ -8,6 +8,17 @@ Please refer to the example section for an in depth tutorial.
 <table>
 <tr><th>Example</th><th>Concept</th></tr>
 <tr><td><a href="0.-Minimize-Mathematical-Function-Rastrigin-Part-1">Minimize-Mathematical-Function-Rastrigin-Part-1</a></td><td>Introduction. Solving numerical problems. Creating a fitness function.</td></tr>
+
+<tr><td><a href="0.-Minimize-Mathematical-Function-Rastrigin-Part-1">Minimize-Mathematical-Function-Rastrigin-Part-1</a></td><td>Introduction. Solving numerical problems. Creating a fitness function.</td></tr>
+<tr><td><a href="2.-Minimize-Mathematical-Function-Rosenbrock">Minimize-Mathematical-Function-Rosenbrock</a></td><td>Multi threading, migration and multi threading</td></tr>
+<tr><td><a href="3.-Charting-,-Visualization-and-result-listener">Charting-,-Visualization-and-result-listener</a></td><td>Using result listeners to access data during computation, display charts showing the ga's output. Save results to file for later usage</td>
+<tr><td><a href="4.-Custom-categorical-problems">Custom-categorical-problems</a></td><td>Implementing custom non numerical problems</td>
+
+
+</tr>
+
+
+
 </table>
 
 #### Terminology 
