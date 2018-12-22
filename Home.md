@@ -3,29 +3,22 @@
 
 # Darwin
 
->The genetic algorithm is a method for solving both constrained and unconstrained optimization problems that is based on natural selection, the process that drives biological evolution. The genetic algorithm repeatedly modifies a population of individual solutions. At each step, the genetic algorithm selects individuals at random from the current population to be parents and uses them to produce the children for the next generation. Over successive generations, the population "evolves" toward an optimal solution. You can apply the genetic algorithm to solve a variety of optimization problems that are not well suited for standard optimization algorithms, including problems in which the objective function is discontinuous, nondifferentiable, stochastic, or highly nonlinear [1]
+Please refer to the example section for an in depth tutorial. 
 
-### Quick Rundown How do GA's work
+<table>
+<tr><th>Example</th><th>Concept</th></tr>
+<tr><td><a href="0.-Minimize-Mathematical-Function-Rastrigin-Part-1">Minimize-Mathematical-Function-Rastrigin-Part-1</a></td><td>Introduction. Solving numerical problems. Creating a fitness function.</td></tr>
+</table>
 
-Darwin extends upon the steps outlined in <a href="https://se.mathworks.com/help/gads/genetic-algorithm.html">Mathworks'</a> genetic algorithm, deviating slightly from most common implementation found elsewhere. The reproduction task is subdivided into elite, crossover and mutation children as well as a clone prevention phase. Resulting offspring are not generated in pairs and the algorithm allows full customization and supports n-parental crossover operations.
-
-## Features
-
--
--
--
--
--
- 
 #### Terminology 
 * **Fitness function:** the main objective of the genetic algorithm is to minimize a given function, otherwise known as objective function. The **fitness value** of an individual indicates how good of a solution the given answer represents
 * **Individual:** a solution to the given problem. An individual holds a unique set of variables which can be applied to the fitness function to compute a value  
 * **Population:** A collection of (solution) individuals 
 * **Generation:** Due to the itterative nature of genetic algorithms a single population
 * **Search Space:** 
-* **Diversity:**
-* **Exploration:**
-* **Exploition:**
+* **Diversity:** How similar individuals in a population are. As the generation count progresses the populations are bound (and expected) to diverge to a solution. Keeping a healthy share of distinct individuals in the population prevents the algorithm to get stuck in local minima. A diverse population features individuals with many different traits. 
+* **Exploration:** 
+* **Exploition:** 
 
 
 #### Key Concepts
